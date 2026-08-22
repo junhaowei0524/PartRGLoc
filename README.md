@@ -2,7 +2,7 @@
 
 ## Overiew
 
-![image-20260822104806843](/home/jhwei/project/PartRGLoc/Image/partrgloc.png)
+![image-20260822104806843](Image/partrgloc.png)
 
 ## Abstract
 
@@ -14,7 +14,7 @@ Experiments across indoor, outdoor, autonomous-driving, and large-scale indoor b
 
 ## Comparison
 
-<img src="/home/jhwei/project/PartRGLoc/Image/compare_method.png" alt="image-20260822103329370" style="zoom:58%;" />    <img src="/home/jhwei/project/PartRGLoc/Image/compare_result.png" alt="image-20260822103431925" style="zoom:41%;" />
+<img src="Image/compare_method.png" alt="image-20260822103329370" style="zoom:58%;" />    <img src="Image/compare_result.png" alt="image-20260822103431925" style="zoom:41%;" />
 
 
 
