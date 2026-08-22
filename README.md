@@ -41,6 +41,22 @@ pip install git+https://github.com/nerfstudio-project/gsplat.git@v1.4.0
 pip install submodules/simple-knn
 ```
 
+```bash
+# create conda env
+conda env create -f environment.yml
+conda activate partrgloc
+
+# install PyTorch with CUDA 12.1
+pip install torch==2.4.1 torchvision==0.19.1 torchaudio==2.4.1 --index-url https://download.pytorch.org/whl/cu121
+
+# install project dependencies
+pip install -r requirements.txt
+
+#install non‑PyPI custom packages
+pip install git+https://github.com/nerfstudio-project/gsplat.git@v1.4.0
+pip install submodules/simple-knn
+```
+
 
 
 ## Dataset
