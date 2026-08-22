@@ -14,7 +14,7 @@ Experiments across indoor, outdoor, autonomous-driving, and large-scale indoor b
 
 ## Comparison
 
-<img src="Image/compare_method.png" alt="image-20260822103329370" style="zoom:58%;" />    <img src="Image/compare_result.png" alt="image-20260822103431925" style="zoom:41%;" />
+<img src="Image/compare_method.png" alt="image-20260822103329370" style="zoom:55%;" />    <img src="Image/compare_result.png" alt="image-20260822103431925" style="zoom:40%;" />
 
 
 
