@@ -25,7 +25,7 @@ Experiments across indoor, outdoor, autonomous-driving, and large-scale indoor b
 
 Our experiments were conducted on **Ubuntu 22.04** with **CUDA 12.1** and **Python 3.8**. While the codebase is expected to be compatible with similar configurations, it has not been extensively tested beyond the reported setup.
 
-```
+```bash
 # create conda env
 conda env create -f environment.yml
 conda activate partrgloc
