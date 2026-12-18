@@ -1,6 +1,6 @@
 # PartRGLoc: Localization-Oriented Covisibility Partitioning for Scalable Regression-to-Gaussian Camera Relocalization
 
-## Overiew
+## Overview
 
 ![image-20260822104806843](Image/partrgloc.png)
 
@@ -8,8 +8,7 @@
 
 Camera relocalization is a key capability for Augmented Reality (AR) and spatial computing systems, where accurate camera pose estimation is essential for aligning physical and virtual environments. However, scaling relocalization to large environments faces two complementary challenges. Specifically, regression-based methods struggle to learn increasingly complex scene mappings. In contrast, Gaussian-based methods incur rapidly growing representation and GPU memory costs. Existing scene partitioning strategies typically address either regression complexity or scalable scene reconstruction, but are not designed to jointly support coarse localization and dense Gaussian pose refinement.
 To address these challenges, we present PartRGLoc, a scalable regression-to-Gaussian relocalization framework built upon a shared partition prior. At its core, we introduce Approximate Covisibility Partitioning (ACP), which jointly considers spatial proximity, viewing-direction consistency, and visual appearance to construct compact and localization-coherent scene partitions. We further develop a cross-representation partition alignment strategy that transfers image-level partition labels to reconstructed 3D geometry, yielding consistently partitioned regression models and Feature Gaussian maps. During inference, PartRGLoc identifies the relevant local partition, estimates an initial pose using the corresponding regression model, and subsequently refines the pose through dense matching against the local Feature Gaussian representation.
-Experiments across indoor, outdoor, autonomous-driving, and large-scale indoor benchmarks demonstrate that PartRGLoc achieves state-of-the-art localization accuracy across all evaluated scenes. Compared with existing Gaussian-based methods, PartRGLoc achieves faster inference, while ACP substantially reduces GPU memory consumption, enabling scalable relocalization for large-scale AR applications.
-
+Experiments across indoor, outdoor, autonomous-driving, and large-scale indoor benchmarks demonstrate that PartRGLoc achieves state-of-the-art localization performance on multiple benchmarks}. Compared with existing Gaussian-based methods, PartRGLoc achieves faster inference, while ACP substantially reduces GPU memory consumption, enabling scalable relocalization for large-scale AR applications.
 
 
 ## Comparison
@@ -155,7 +154,3 @@ bash scripts/test_cambridge_partition.sh
 ```
 
 
-
-## Note
-
-For anonymous review, we currently provide only a subset of the source code and datasets necessary to reproduce the main results. Additional datasets, complete source code, and comprehensive implementation details will be released upon acceptance of the paper. We will make these resources publicly available to facilitate reproducibility and further research.
